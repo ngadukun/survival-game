@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #10140f;
+  color: #f0ead8;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 30px;
+  color: #ffb703;
+}
+
+.tagline {
+  margin: 0 0 14px;
+  color: #c9c2a8;
+  font-style: italic;
+}
+
+#hud {
+  background: #1d2b1a;
+  border: 1px solid #4a6b43;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  max-width: 832px;
+  border: 2px solid #4a6b43;
+  border-radius: 8px;
+  background: #3f7a37;
+}
+
+#status {
+  min-height: 20px;
+  margin: 10px 0;
+  color: #ffd60a;
+  font-size: 14px;
+}
+
+.help {
+  border-top: 1px solid #4a6b43;
+  padding-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d8d2bd;
+}
+
+.help h2 {
+  font-size: 18px;
+  color: #ffb703;
+  margin-bottom: 4px;
+}
+
+.help ul {
+  margin: 4px 0 8px;
+  padding-left: 20px;
+}
+
+code {
+  background: #1d2b1a;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
